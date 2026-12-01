@@ -1,0 +1,20 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: green;
+}
+
+li {
+    font-size: 18px;
+    margin: 10px;
+}
